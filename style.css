@@ -1,0 +1,90 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(0, 0%, 8%);
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Card Styling */
+.card {
+  background-color: hsl(0, 0%, 12%);
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 350px;
+  width: 100%;
+}
+
+/* Avatar */
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+/* Name */
+.card h1 {
+  font-size: 1.5rem;
+  color: white;
+}
+
+/* Location */
+.card h2 {
+  font-size: 0.9rem;
+  color: hsl(75, 94%, 57%);
+  margin-top: 5px;
+}
+
+/* Bio */
+.card p {
+  font-size: 0.85rem;
+  color: hsl(0, 0%, 80%);
+  margin: 15px 0 20px;
+}
+
+/* Links */
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  display: block;
+  background-color: hsl(0, 0%, 20%);
+  padding: 12px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: black;
+}
+
+/* Highlight GitHub as in active state example */
+
+
+.github:hover {
+  background-color: hsl(75, 94%, 50%);
+}
+
+/* Responsive */
+@media (max-width: 375px) {
+  .card {
+    margin: 0 15px;
+  }
+}
